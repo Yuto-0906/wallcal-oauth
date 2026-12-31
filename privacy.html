@@ -17,7 +17,7 @@
     <div>
       <p class="eyebrow">PRIVACY POLICY</p>
       <h1>プライバシーポリシー</h1>
-      <p class="updated">最終更新日：2026年11月4日</p>
+      <p class="updated">最終更新日：2026年12月31日</p>
     </div>
   </header>
 
@@ -40,8 +40,16 @@
       </p>
       <p>
         Googleカレンダーを利用する場合、本アプリはGoogleの認証画面と
-        Google Calendar APIを使用します。Googleカレンダーの情報はGoogleから
-        利用者の端末へ直接送信され、開発者のサーバーを経由しません。
+        Google Calendar API（読み取り専用スコープ <code>calendar.readonly</code>）を使用します。
+        取得したGoogleカレンダーの情報はGoogleから利用者の端末へ直接送信され、
+        壁紙画像の生成のみに使用されます。開発者のサーバーへ送信、保存されることはありません。
+      </p>
+      <p>
+        本アプリによるGoogle APIから取得した情報の使用および他のアプリへの転送は、
+        限定的使用（Limited Use）の要件を含め、
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a>
+        に準拠します。また、Google Workspace API（Google Calendar APIを含む）を通じて取得した
+        利用者データを、汎用的な人工知能（AI）または機械学習（ML）モデルの開発、改善、または学習のために使用しません。
       </p>
     </section>
 
@@ -84,8 +92,10 @@
       <h2>7. 利用者による管理</h2>
       <p>
         カレンダーや写真へのアクセス許可は、iPhoneの「設定」からいつでも変更できます。
-        Google連携は本アプリ内から解除できます。本アプリを削除すると、本アプリが端末内に保存した
-        設定と背景画像も削除されます。
+        Google連携は本アプリ内から解除できるほか、
+        <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">Googleアカウントのサードパーティ接続設定</a>
+        からいつでもアクセス権限を取り消せます。本アプリを削除すると、本アプリが端末内に保存した
+        設定、認証トークン、および背景画像も削除されます。
       </p>
     </section>
 
@@ -103,6 +113,32 @@
         本ポリシーに関するお問い合わせは、
         <a href="mailto:dev@yutogemma.jp">dev@yutogemma.jp</a>
         からご連絡ください。
+      </p>
+    </section>
+
+    <section lang="en">
+      <h2>Google API User Data Disclosure (English)</h2>
+      <p>
+        WallCal accesses Google Calendar data solely in read-only mode
+        (<code>https://www.googleapis.com/auth/calendar.readonly</code>) after explicit user consent
+        to retrieve calendar names, colors, and event titles/schedules so the app can render a custom
+        lock-screen calendar wallpaper directly on the user's device.
+      </p>
+      <p>
+        All Google Calendar data is processed locally on the user's device and is never transmitted to,
+        stored on, or shared with developer servers or any third parties. OAuth tokens are stored
+        locally on the device and removed when the user disconnects Google Calendar or deletes the app.
+      </p>
+      <p>
+        WallCal's use and transfer to any other app of information received from Google APIs will adhere
+        to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </p>
+      <p>
+        WallCal explicitly affirms that Google Workspace APIs (including the Google Calendar API) and
+        user data obtained through them are not used to develop, improve, or train generalized
+        artificial intelligence (AI) and/or machine learning (ML) models.
       </p>
     </section>
   </main>
